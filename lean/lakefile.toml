@@ -1,0 +1,21 @@
+name = "MarkedLengthRecovery"
+version = "1.0.0"
+defaultTargets = ["MarkedLengthRecovery", "RegistrySolution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "MarkedLengthRecovery"
+
+[[lean_lib]]
+name = "RegistryChallenge"
+
+[[lean_lib]]
+name = "RegistrySolution"
